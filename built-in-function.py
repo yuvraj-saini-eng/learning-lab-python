@@ -6,7 +6,7 @@ print ("World", "i'm", "yuvraj")
 
 
 num = int(input("enter a no."))
-if num <5:
+if num <=5:
     print(num, "less than 5 or equal to 5")
 else:
     print(num, "is grater than 5")
