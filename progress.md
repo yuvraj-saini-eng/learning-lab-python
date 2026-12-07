@@ -76,7 +76,78 @@ Repo: learning-lab-python | Editor: VS Code | Python 3.13
 
 ## Next
 
-- Logical (`and`, `or`, `not`), assignment (`+=`), identity (`is`), membership (`in`), binary operators
-- Age-category exercise (child, teen, adult, senior)
-- Rename files to underscores; add `.gitignore`
-- Push repo to GitHub and write the Week 1 deliverable script
+## Day 3 (03-12-2026): Type conversion and first operators
+
+**Learned**
+
+- Type conversion: `int()`, `float()`, `str()`, `bool()`, `list()`, `round()`
+- `int(3.9)` cuts off the decimal; `round(2.5)` gives 2
+- `try / except ValueError` with a `while True` loop that re-asks until input is valid
+- `strip()`, `lstrip()`, `rstrip()`
+- f-strings: only `{ }` is evaluated; `{x=}` and `:.2f`
+- Arithmetic and comparison operators; built a small calculator
+
+**Mistakes and fixes**
+
+- `type("text", result)` crashed: `type()` takes one argument
+- `type(result)` inside f-string quotes printed as plain text
+- `{x + 5}` crashed because `input()` returns text
+- `a**a + b**b + 2*a*b` gave 3421 instead of 81
+
+---
+
+## Day 4 (04-12-2026): Logical, assignment, identity, membership operators
+
+**Learned**
+
+- `and`, `or`, `not`; `or` returns the first truthy value, `and` the first falsy
+- Assignment shortcuts: `+=`, `-=`, `*=`, `//=`, `%=`, `**=`; swap with `a, b = b, a`
+- `is` vs `==`; `c = a` shares one list, `.copy()` makes a new one
+- `in` / `not in` on strings, lists, dicts (dict checks keys only)
+- Precedence and associativity (`**` is right to left)
+- First `git commit` and `git push` to GitHub
+
+**Mistakes and fixes**
+
+- `ValueError: too many values to unpack` (4 values for 3 variables)
+- `print(n, type)` instead of `type(n)`
+
+---
+
+## Day 5 (05-12-2026): Week 1 scripts
+
+**Built**
+
+- `profile_summary.py`: cleans input, validates age and email in loops, formatted summary
+- `area_calculator.py`: rectangle, circle, triangle with `math.pi`
+- `shopping_cart.py`: price, quantity, discount
+
+**Learned**
+
+- `try/except` is for crashes (`int("abc")`); `if/else` is for wrong-but-valid values (a bad email)
+- `tempCodeRunnerFile.py` comes from running selected text in Code Runner; add it to `.gitignore`
+- Rename files with underscores, not hyphens
+
+---
+
+## Day 7 (07-12-2026): Week 2 starts: decisions
+
+**Practiced `if / elif / else`**
+
+- Mobile number check, even/odd, age check, Y/N response, calculator, marks and grades
+
+**Lessons**
+
+- Use `startswith()` for prefixes, not `in`
+- `else` takes no condition, and it also catches garbage input
+- It is `elif`, not `elsif`
+- Validate input before converting it
+- Order conditions from strict to loose
+- A missing `not` before `isdigit()` reversed the logic
+- Test boundary values (99 / 100 / 101)
+
+**Open**
+
+- Fix the `marks >= 100` boundary bug
+- Next: `while` loops, `for` and `range`, lists, tuples, dicts, sets, slicing
+- Week 2 deliverable: command-line task tracker (CLI v0.1) with a README
