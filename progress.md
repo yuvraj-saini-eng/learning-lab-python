@@ -151,3 +151,59 @@ Repo: learning-lab-python | Editor: VS Code | Python 3.13
 - Fix the `marks >= 100` boundary bug
 - Next: `while` loops, `for` and `range`, lists, tuples, dicts, sets, slicing
 - Week 2 deliverable: command-line task tracker (CLI v0.1) with a README
+
+## Day 8 (08-12-2026): Week 2, nested if/else and first while loops
+
+**Learned**
+
+- Nested `if / elif / else`: every `else` must line up with the `if` it belongs to
+- Closed gaps in conditions (500 to 999 was falling into the wrong branch)
+- `while` loop parts: start value, condition, change
+- Infinite loops and `Ctrl + C`
+- `try/except` before `float()` so `abc` doesn't crash
+
+**Practiced**
+
+- Nested if/else: money, hungry, restaurant program
+- `while` loop printing a name 5 times, with empty-name check
+- Numbers 1 to 10, even numbers 2 to 20
+
+**Mistakes and fixes**
+
+- Extra `else` with no matching `if` gave a SyntaxError
+- `l += 2` inside an `if` froze the loop (infinite loop)
+- Boundary values 100 and 500 fell through to the wrong branch
+
+---
+
+## Day 9 (09-12-2026): Week 2, while loop patterns
+
+**Learned**
+
+- Running total: `total += n`, print once after the loop
+- Off-by-one bugs: start value, `<=` vs `<`, print before update
+- `while True` + `break` for input validation
+- Sentinel exit value (`q`) with `.strip()` and `.lower()`
+- `"q" in food.lower()` as a rule inside a loop
+
+**Built**
+
+- Sum 1 to 100 (5050) and even sum (2550)
+- Table of 7
+- Re-ask until name is not empty
+- Food loop that rejects words containing q, quits on `q`
+- Validated number input (1 to 20) with empty, `isdigit()`, and range checks
+
+**Mistakes and fixes**
+
+- `sum += 1` instead of `sum += n`; renamed `sum` to `total` (built-in name)
+- `print(total)` inside the loop printed every running total
+- Table started at `i = 0`, so it printed `7 x 0` (and `7 x 11` before the order fix)
+- `.strip` without `()` stored a method, not text
+- `input()` result not stored (`input(...)` instead of `name = input(...)`)
+
+**Next**
+
+- `for` loops and `range`
+- Lists, tuples, dicts, sets, slicing
+- Week 2 deliverable: command-line task tracker with a README
