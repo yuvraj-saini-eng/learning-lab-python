@@ -10,8 +10,8 @@
 # i=0
 # while i<=10:
 #     i+=2
-#     if i==6:
-#         continue
+    # if i==6:
+    #     continue
 #     # print("continue statement pass here")
 #     print(i)
 #     # else:
@@ -37,13 +37,14 @@
 #         print(l)
 #     l+=1
 
-# total=0
-# n=0
+total=0
+n=0
 
-# while n<=100:
-#     total+=n
-#     n +=2
-# print(total)
+while n<100:
+    total+=n
+    n +=2
+    print(n)
+print(total)
 
 # i=1
 # while i<=10:
@@ -72,17 +73,25 @@
 # print("bye👋")
 
 
-while True:
-    raw = input("Enter the no: ").strip()
-    if not raw:
-        print("Number can't be empty.")
-    elif not raw.isdigit():
-        print(f"{raw} is not a whole no")
-    elif not 1<= int(raw) <= 20:
-        print(f"{raw} is out of range")
-    else:
-        break
+# while True:
+#     raw = input("Enter the no: ").strip()
+#     if not raw:
+#         print("Number can't be empty.")
+#     elif not raw.isdigit():
+#         print(f"{raw} is not a whole no")
+#     elif not 1<= int(raw) <= 20:
+#         print(f"{raw} is out of range")
+#     else:
+#         break
 
-num = int(raw)
-print(f"the no is {num}")
-print("bye👋")
+# num = int(raw)
+# print(f"the no is {num}")
+# print("bye👋")
+
+# import time
+
+# num = int(input("Enter a timer"))
+# while num > 0:
+#     print(num)
+#     num-=1
+#     time.sleep(1)
