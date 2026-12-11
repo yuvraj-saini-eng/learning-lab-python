@@ -207,3 +207,65 @@ Repo: learning-lab-python | Editor: VS Code | Python 3.13
 - `for` loops and `range`
 - Lists, tuples, dicts, sets, slicing
 - Week 2 deliverable: command-line task tracker with a README
+
+## Day 10 (10-12-2026): Week 2, for loops
+
+**Learned**
+
+- `for` over a string, a list and `range()` (all three forms)
+- `enumerate`, `break`, `continue`
+- Accumulators: `total += i`, `fact *= i`
+- `if` before the loop validates the whole input; `if` inside decides per item
+- Never name a variable `list` or `sum` (built-in names)
+
+**Built**
+
+- Vowel filter and vowel count
+- Timer with `time.sleep`
+- Sum of odd and even numbers, sum 1 to N, factorial, multiplication table
+
+## Day 11 (11-12-2026): Week 2, Nested Loops
+
+**Learned**
+
+- Nested `for` loops: an inner loop executes completely for each outer-loop iteration.
+- Nested `while` loops: initialize and update the inner counter correctly.
+- How outer and inner loop variables interact.
+- Using `end=" "` to print values on the same line.
+- Using `print()` to move to the next line after each row.
+- Generating number patterns using nested loops.
+- Using arithmetic expressions inside nested loops.
+- Understanding `break` and `continue` inside nested loops.
+
+**Practiced**
+
+- Printing coordinate pairs using two nested loops.
+- Generating floor and room combinations.
+- Increasing number patterns:
+  ```text
+  1
+  1 2
+  1 2 3
+  1 2 3 4
+  ```
+- Repeating the row number:
+  ```text
+  1
+  2 2
+  3 3 3
+  4 4 4 4
+  ```
+- Generating addition and multiplication grids.
+- Creating multiplication-based triangular patterns.
+- Controlling nested loops using `break` and `continue`.
+- Printing rectangular patterns using nested `while` loops.
+- Generating triangular patterns using nested `while` loops.
+
+**Important Lessons**
+
+- The outer loop controls the rows.
+- The inner loop controls the elements inside each row.
+- Reset the inner `while` counter for every outer iteration.
+- `break` terminates the nearest enclosing loop, not automatically both loops.
+- `continue` skips the remaining statements in the current iteration.
+- Indentation determines which loop owns each statement.
