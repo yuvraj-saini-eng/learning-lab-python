@@ -269,3 +269,74 @@ Repo: learning-lab-python | Editor: VS Code | Python 3.13
 - `break` terminates the nearest enclosing loop, not automatically both loops.
 - `continue` skips the remaining statements in the current iteration.
 - Indentation determines which loop owns each statement.
+
+---
+
+## Day 12 (12-12-2026): Week 2, Collections (Lists, Tuples, Sets, Dictionaries)
+
+**Learned**
+
+### Lists
+
+- Creating lists using `[]`
+- Indexing and negative indexing
+- Slicing (`[start:end]`, `[::-1]`)
+- `append()`, `insert()`, `pop()`, `remove()`
+- `count()`, `sort()`
+- Storing user input in a list using a `for` loop
+- Removing duplicates using `set()`
+- Converting list items to lowercase with list comprehensions
+
+### Tuples
+
+- Creating tuples using `()`
+- Single-element tuple syntax `(value,)`
+- Indexing and slicing
+- `count()` and `index()`
+- Tuples are immutable (cannot use `append()`, `insert()`, `remove()`, `pop()`)
+- Concatenation using `+`
+
+### Sets
+
+- Creating sets using `{ }`
+- Automatic duplicate removal
+- `add()`, `remove()`
+- Membership tests using `in`
+- Sets are unordered and do not support indexing
+
+### Dictionaries
+
+- Creating dictionaries using key-value pairs
+- Accessing values using keys
+- Adding and updating entries
+- Deleting entries using `del`
+- Checking keys with `in`
+- Using `get()`, `keys()`, `values()`, and `items()`
+- Looping through dictionaries with `for key, value in dict.items()`
+- Creating dictionaries dynamically using user input
+- Difference between string keys `"3"` and integer keys `3`
+- Introduction to nested dictionaries
+
+**Practiced**
+
+- Creating and modifying collections interactively
+- User-driven list and dictionary creation
+- Player-position dictionary exercises
+- Duplicate removal and normalization using `.lower()`
+- Dictionary iteration and display formatting
+
+**Important Lessons**
+
+- `append()` and `insert()` modify a list and return `None`
+- `input()` always returns a string unless converted
+- Sets keep only unique values
+- Tuples cannot be modified after creation
+- Dictionary keys must be unique
+- `"3"` and `3` are different dictionary keys
+- Collections can be combined with loops and conditions to build useful CLI programs
+
+**Next**
+
+- Build Week 2 deliverable: CLI Task Tracker v0.1
+- Start Functions (`def`)
+- Begin Week 3: Functions, Files, JSON, and Error Handling
