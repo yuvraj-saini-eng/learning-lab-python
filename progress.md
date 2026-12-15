@@ -340,3 +340,27 @@ Repo: learning-lab-python | Editor: VS Code | Python 3.13
 - Build Week 2 deliverable: CLI Task Tracker v0.1
 - Start Functions (`def`)
 - Begin Week 3: Functions, Files, JSON, and Error Handling
+
+## Day 12 (12-12-2026): Week 2 Project
+
+### Built
+
+- Grocery Tracker CLI
+
+### Features
+
+- Add item
+- List items
+- Update quantity
+- Delete item
+- Search item
+- Calculate total bill
+
+### Concepts Practiced
+
+- Lists of dictionaries
+- Menu-driven programs
+- CRUD operations
+- Loops and conditions
+- Running totals
+- User input validation
