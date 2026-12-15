@@ -14,7 +14,7 @@ Operations:
 
 nums= (1,5,6, "loop")
 print(nums)
-# nums.pop("loop")
+nums.pop("loop")
 print(nums)
 print(nums[0])
 print(nums[1:])
