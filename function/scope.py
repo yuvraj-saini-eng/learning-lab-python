@@ -7,13 +7,13 @@
 - To change an outside value: count = add_one(count)
 '''
 
-# def f():
-#     a = 3
-#     return a + 1
+def f():
+    a = 3
+    return a + 1
 
-# print(f())
-# result= f()
-# print(result)
+print(f())
+result= f()
+print(result)
 
 
 x = 7
