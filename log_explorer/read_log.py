@@ -8,6 +8,9 @@
 '''
 
 
-with open("function/sample.log") as f:
-    for line in f:
-        print(line)
+with open("sample.log", encoding="utf-8") as rf:
+    with open ("error.txt", "w", encoding="utf-8") as wf:
+        for line in rf:
+            if "ERROR" in line:
+                print(line.strip())
+                wf.write(line)

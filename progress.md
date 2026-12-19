@@ -364,3 +364,22 @@ Repo: learning-lab-python | Editor: VS Code | Python 3.13
 - Loops and conditions
 - Running totals
 - User input validation
+
+## Day 18: Modules
+
+- A module is a .py file; import runs the whole file once.
+- import x / from x import y / import x as z
+- if **name** == "**main**": runs only when the file is run directly.
+- sys.path = folders Python searches, in order; it holds FOLDERS, not files.
+- "C:\Users\..." needs r"..." or I get a unicode error.
+- Never name my file random.py / math.py (shadows the real module).
+
+## Day 19: File read / write
+
+- open() with a bare name is relative to the TERMINAL's folder; Path(**file**).parent / "name" always works.
+- with open(...) as f: closes the file automatically (context manager).
+- 'r' read, 'w' write (ERASES first), 'a' append (adds to end).
+- f.write() adds no newline; add \n myself.
+- Filter copy: for line in rf: if "ERROR" in line: wf.write(line)
+- print() shows on screen; only wf.write() puts it in the file.
+- Always use encoding="utf-8" for text files.
